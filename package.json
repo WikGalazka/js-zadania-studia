@@ -1,0 +1,10 @@
+{
+  "name": "js-zadania-studia",
+  "version": "1.0.0",
+  "description": "Rozwiazania zadan JavaScript 1-15",
+  "type": "module",
+  "scripts": {
+    "start": "node run-all.mjs"
+  },
+  "private": true
+}
